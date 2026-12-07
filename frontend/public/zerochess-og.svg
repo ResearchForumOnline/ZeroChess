@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="32" x2="1140" y2="598" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#031018"/>
+      <stop offset="0.48" stop-color="#071A26"/>
+      <stop offset="1" stop-color="#02060B"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(852 150) rotate(135) scale(398 258)">
+      <stop stop-color="#4DEAFF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#4DEAFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(312 228) rotate(90) scale(250 330)">
+      <stop stop-color="#FFB36C" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FFB36C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="board" x1="430" y1="224" x2="888" y2="528" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#103140"/>
+      <stop offset="1" stop-color="#09141C"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#60FFD9"/>
+      <stop offset="1" stop-color="#4DEAFF"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFD39B"/>
+      <stop offset="1" stop-color="#FFB36C"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#core)"/>
+  <rect width="1200" height="630" fill="url(#warm)"/>
+
+  <g opacity=".26" stroke="#60FFD9" stroke-width="1">
+    <path d="M0 508H1200"/>
+    <path d="M0 538H1200"/>
+    <path d="M0 568H1200"/>
+    <path d="M0 598H1200"/>
+    <path d="M100 418V630"/>
+    <path d="M184 390V630"/>
+    <path d="M268 364V630"/>
+    <path d="M352 338V630"/>
+    <path d="M436 312V630"/>
+    <path d="M520 286V630"/>
+    <path d="M604 260V630"/>
+    <path d="M688 286V630"/>
+    <path d="M772 312V630"/>
+    <path d="M856 338V630"/>
+    <path d="M940 364V630"/>
+    <path d="M1024 390V630"/>
+    <path d="M1108 418V630"/>
+  </g>
+
+  <g opacity=".12" fill="#60FFD9" font-family="'Consolas','Lucida Console',monospace" font-size="26" letter-spacing="4">
+    <text x="74" y="106">010101 VOID VOID VOID</text>
+    <text x="762" y="88">MATRIX</text>
+    <text x="856" y="118">ZERO</text>
+    <text x="98" y="560">AI PLAYS AGAINST YOU</text>
+    <text x="742" y="560">AI CAN PLAY FOR YOU</text>
+  </g>
+
+  <g filter="url(#softGlow)">
+    <circle cx="884" cy="174" r="88" stroke="#60FFD9" stroke-opacity=".38" stroke-width="5"/>
+    <circle cx="884" cy="174" r="56" stroke="#FFB36C" stroke-opacity=".34" stroke-width="4"/>
+    <circle cx="884" cy="174" r="10" fill="#FFB36C"/>
+  </g>
+
+  <g opacity=".92">
+    <path d="M470 248L832 248L920 512L382 512L470 248Z" fill="url(#board)" stroke="#1D576A" stroke-width="2"/>
+    <g stroke="#123848" stroke-width="1">
+      <path d="M425 294H875"/>
+      <path d="M412 340H888"/>
+      <path d="M399 386H901"/>
+      <path d="M387 432H913"/>
+      <path d="M399 478H901"/>
+      <path d="M464 248L382 512"/>
+      <path d="M509 248L449 512"/>
+      <path d="M554 248L516 512"/>
+      <path d="M599 248L583 512"/>
+      <path d="M644 248L650 512"/>
+      <path d="M689 248L717 512"/>
+      <path d="M734 248L784 512"/>
+      <path d="M779 248L851 512"/>
+    </g>
+    <g opacity=".9">
+      <rect x="553" y="212" width="196" height="36" rx="10" fill="#08131B" stroke="#60FFD9" stroke-opacity=".24"/>
+      <text x="651" y="236" text-anchor="middle" fill="#60FFD9" font-family="'Consolas','Lucida Console',monospace" font-size="15" letter-spacing="5">VOID ARENA</text>
+    </g>
+    <g filter="url(#softGlow)">
+      <path d="M435 498C486 456 558 432 650 432C742 432 814 456 865 498" stroke="#4DEAFF" stroke-width="8" stroke-linecap="round" stroke-opacity=".78"/>
+    </g>
+    <g>
+      <rect x="502" y="350" width="54" height="54" fill="#133A48" stroke="#60FFD9" stroke-opacity=".55"/>
+      <rect x="556" y="350" width="54" height="54" fill="#DEBF94" stroke="#FFD39B" stroke-opacity=".65"/>
+      <rect x="610" y="350" width="54" height="54" fill="#133A48" stroke="#60FFD9" stroke-opacity=".55"/>
+      <rect x="664" y="350" width="54" height="54" fill="#DEBF94" stroke="#FFD39B" stroke-opacity=".65"/>
+      <rect x="718" y="350" width="54" height="54" fill="#133A48" stroke="#60FFD9" stroke-opacity=".55"/>
+      <rect x="772" y="350" width="54" height="54" fill="#DEBF94" stroke="#FFD39B" stroke-opacity=".65"/>
+      <rect x="526" y="296" width="38" height="42" rx="8" fill="#0D2430" stroke="#60FFD9" stroke-opacity=".62"/>
+      <rect x="584" y="290" width="42" height="54" rx="8" fill="#F3E0BE" stroke="#FFB36C" stroke-opacity=".72"/>
+      <rect x="645" y="283" width="52" height="62" rx="8" fill="#0D2430" stroke="#60FFD9" stroke-opacity=".62"/>
+      <rect x="716" y="292" width="42" height="52" rx="8" fill="#F3E0BE" stroke="#FFB36C" stroke-opacity=".72"/>
+    </g>
+  </g>
+
+  <g>
+    <text x="80" y="116" fill="#60FFD9" font-family="'Consolas','Lucida Console',monospace" font-size="24" letter-spacing="8">ZEROCHESS</text>
+    <text x="80" y="234" fill="#F5EEDF" font-family="'Bahnschrift','Segoe UI',sans-serif" font-size="76" font-weight="700">Enter The Void</text>
+    <text x="80" y="290" fill="#C3D0D9" font-family="'Segoe UI Variable Text','Segoe UI',sans-serif" font-size="28">A modern matrix chess world for solo play, live rooms, and AI backup.</text>
+  </g>
+
+  <g>
+    <rect x="80" y="340" width="262" height="74" rx="18" fill="#08131B" stroke="#60FFD9" stroke-opacity=".24"/>
+    <text x="112" y="372" fill="#60FFD9" font-family="'Consolas','Lucida Console',monospace" font-size="16" letter-spacing="5">SOLO</text>
+    <text x="112" y="402" fill="#F4EEE2" font-family="'Segoe UI Variable Text','Segoe UI',sans-serif" font-size="26" font-weight="700">AI is playing against you.</text>
+
+    <rect x="80" y="434" width="262" height="74" rx="18" fill="#08131B" stroke="#FFB36C" stroke-opacity=".24"/>
+    <text x="112" y="466" fill="#FFB36C" font-family="'Consolas','Lucida Console',monospace" font-size="16" letter-spacing="5">ASSIST</text>
+    <text x="112" y="496" fill="#F4EEE2" font-family="'Segoe UI Variable Text','Segoe UI',sans-serif" font-size="26" font-weight="700">AI can play your turn too.</text>
+  </g>
+
+  <g opacity=".8">
+    <path d="M1042 172L1098 222L1042 272L986 222L1042 172Z" stroke="url(#teal)" stroke-width="4"/>
+    <path d="M1042 193V251" stroke="url(#teal)" stroke-width="4"/>
+    <path d="M1013 222H1071" stroke="url(#teal)" stroke-width="4"/>
+  </g>
+</svg>

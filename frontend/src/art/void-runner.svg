@@ -1,0 +1,62 @@
+<svg width="512" height="768" viewBox="0 0 512 768" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="coatOuter" x1="96" y1="126" x2="404" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#161F29"/>
+      <stop offset="0.45" stop-color="#0A1017"/>
+      <stop offset="1" stop-color="#04080D"/>
+    </linearGradient>
+    <linearGradient id="coatInner" x1="178" y1="208" x2="332" y2="676" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F161F"/>
+      <stop offset="1" stop-color="#060B10"/>
+    </linearGradient>
+    <linearGradient id="vest" x1="222" y1="214" x2="288" y2="664" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8ED"/>
+      <stop offset="0.55" stop-color="#F0E8DB"/>
+      <stop offset="1" stop-color="#C8C0B4"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="170" y1="88" x2="338" y2="278" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A3643"/>
+      <stop offset="1" stop-color="#0A1118"/>
+    </linearGradient>
+    <radialGradient id="maskGloss" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(242 144) rotate(35) scale(46 88)">
+      <stop stop-color="#3E4D5E"/>
+      <stop offset="0.45" stop-color="#151C23"/>
+      <stop offset="1" stop-color="#020406"/>
+    </radialGradient>
+    <linearGradient id="signalGlow" x1="98" y1="618" x2="236" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9F61" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#FFB36E" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#FFB36E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="voidGlow" x1="208" y1="188" x2="308" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FFFF3" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#8FFFF3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M176 164L208 94H316L354 164L338 214L184 214L176 164Z" fill="url(#hood)"/>
+  <path d="M212 112C226 78 242 60 256 56C270 60 286 78 300 112C286 102 272 98 256 98C240 98 226 102 212 112Z" fill="#22303D"/>
+  <path d="M194 146C206 102 228 78 256 70C284 78 306 102 318 146L330 194C314 162 288 140 256 140C224 140 198 162 182 194L194 146Z" fill="url(#hood)"/>
+  <path d="M256 116C296 116 324 148 324 204C324 268 300 322 256 322C212 322 188 268 188 204C188 148 216 116 256 116Z" fill="#091018"/>
+  <path d="M256 128C290 128 312 156 312 210C312 264 292 306 256 306C220 306 200 264 200 210C200 156 222 128 256 128Z" fill="url(#maskGloss)"/>
+  <path d="M216 214L234 196H278L298 214L314 252L294 680H218L198 252L216 214Z" fill="url(#vest)"/>
+  <path d="M188 230L226 194H286L324 230L366 628L304 712H214L142 628L188 230Z" fill="url(#coatOuter)"/>
+  <path d="M204 246L230 214H284L312 246L286 324H228L204 246Z" fill="url(#coatInner)"/>
+  <path d="M240 264H272L280 662H232L240 264Z" fill="#FBF5EA"/>
+  <rect x="244" y="334" width="24" height="24" rx="8" fill="#BDB4A7"/>
+  <rect x="244" y="390" width="24" height="24" rx="8" fill="#BDB4A7"/>
+  <rect x="244" y="446" width="24" height="24" rx="8" fill="#BDB4A7"/>
+  <path d="M238 256L256 286L274 256H238Z" fill="#0A1118"/>
+  <path d="M154 256L124 408L118 580L164 650L192 450L206 296L154 256Z" fill="url(#coatOuter)"/>
+  <path d="M342 244L386 404L396 568L346 628L316 432L302 298L342 244Z" fill="url(#coatOuter)"/>
+  <path d="M140 604L100 688L150 714L214 616L140 604Z" fill="url(#coatOuter)"/>
+  <path d="M304 618L356 714H414L356 588L304 618Z" fill="url(#coatOuter)"/>
+  <path d="M100 610C138 542 158 494 184 454C202 474 216 492 236 522C194 576 162 620 118 684L100 610Z" fill="url(#signalGlow)"/>
+  <path d="M172 206L152 244L182 284L208 242L172 206Z" fill="#0E151D"/>
+  <path d="M340 206L362 244L330 286L304 242L340 206Z" fill="#0E151D"/>
+  <path d="M208 222L180 372" stroke="#90FFF0" stroke-opacity="0.18" stroke-width="4"/>
+  <path d="M306 354L348 272" stroke="#90FFF0" stroke-opacity="0.18" stroke-width="4"/>
+  <path d="M204 214C226 214 240 230 240 252H198L204 214Z" fill="#0D141B"/>
+  <path d="M272 214C294 214 310 230 314 252H272V214Z" fill="#0D141B"/>
+  <path d="M246 186C252 180 260 180 266 186L292 214H220L246 186Z" fill="#0C1218"/>
+  <path d="M214 344C228 338 246 336 256 336C266 336 284 338 298 344" stroke="url(#voidGlow)" stroke-width="8" stroke-linecap="round"/>
+</svg>

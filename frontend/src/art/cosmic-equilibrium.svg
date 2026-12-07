@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" x2="1280" y1="90" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1830"/>
+      <stop offset=".52" stop-color="#1C3248"/>
+      <stop offset="1" stop-color="#070A12"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0" cy="0" r="1" gradientTransform="translate(432 462) rotate(90) scale(268 308)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB579" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#FFB579" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool" cx="0" cy="0" r="1" gradientTransform="translate(982 442) rotate(90) scale(286 326)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9DEEFF" stop-opacity=".84"/>
+      <stop offset="1" stop-color="#9DEEFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurGlow" width="200%" height="200%" x="-50%" y="-50%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bg)" rx="40"/>
+  <rect width="1400" height="900" fill="url(#warm)" opacity=".82" rx="40"/>
+  <rect width="1400" height="900" fill="url(#cool)" opacity=".92" rx="40"/>
+  <g opacity=".13" stroke="#D9F6FF" stroke-width="1.4">
+    <path d="M96 140H1308"/>
+    <path d="M96 260H1308"/>
+    <path d="M96 380H1308"/>
+    <path d="M96 500H1308"/>
+    <path d="M96 620H1308"/>
+    <path d="M96 740H1308"/>
+    <path d="M220 70V820"/>
+    <path d="M430 70V820"/>
+    <path d="M640 70V820"/>
+    <path d="M850 70V820"/>
+    <path d="M1060 70V820"/>
+    <path d="M1270 70V820"/>
+  </g>
+  <g font-family="'Trebuchet MS', sans-serif" font-size="62" opacity=".62">
+    <text x="156" y="202" fill="#FFF6E6">+</text>
+    <text x="1190" y="196" fill="#D7FBFF">+</text>
+    <text x="1094" y="310" fill="#FFD1AE">++</text>
+    <text x="103" y="364" fill="#FFD1AE">=</text>
+    <text x="1216" y="438" fill="#FCF4DE">+</text>
+    <text x="242" y="576" fill="#D7FBFF">=</text>
+    <text x="1152" y="640" fill="#FFD1AE">+</text>
+    <text x="324" y="734" fill="#FFF6E6">L</text>
+  </g>
+  <g font-family="'Trebuchet MS', sans-serif" font-size="40" opacity=".28">
+    <text x="108" y="132" fill="#E6FBFF">s(t)=1/2</text>
+    <text x="318" y="266" fill="#FFF0DB">5^2/3</text>
+    <text x="842" y="240" fill="#EFFBFF">Br</text>
+    <text x="210" y="340" fill="#FFF0DB">2</text>
+    <text x="996" y="370" fill="#EFFBFF">1/2</text>
+    <text x="258" y="470" fill="#FFF0DB">4</text>
+    <text x="1042" y="540" fill="#EFFBFF">2</text>
+    <text x="740" y="650" fill="#FFF0DB">3/5</text>
+    <text x="222" y="684" fill="#EFFBFF">lambda</text>
+  </g>
+  <circle cx="430" cy="454" r="174" fill="#FF8F5E" fill-opacity=".15" filter="url(#blurGlow)"/>
+  <circle cx="976" cy="430" r="194" fill="#7EE9FF" fill-opacity=".18" filter="url(#blurGlow)"/>
+  <circle cx="1116" cy="374" r="72" fill="none" stroke="#FFF1DB" stroke-width="8" opacity=".68"/>
+  <circle cx="1116" cy="374" r="112" fill="none" stroke="#9EDFFF" stroke-opacity=".34" stroke-width="2"/>
+  <path d="M702 176C760 176 808 224 808 282V288C808 350 850 402 912 402H976" opacity=".38" stroke="#DDF9FF" stroke-width="2"/>
+  <path d="M702 176C644 176 596 224 596 282V288C596 350 554 402 492 402H426" opacity=".36" stroke="#FFF0DC" stroke-width="2"/>
+  <path d="M700 210C626 210 548 254 510 334C468 422 472 540 500 668" stroke="#FFD7BF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M700 210C776 210 854 254 892 334C934 422 930 540 902 668" stroke="#A8F1FF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M512 666C620 642 638 640 698 640C760 640 790 644 894 666" stroke="#E7F8FF" stroke-opacity=".4" stroke-width="2"/>
+  <path d="M582 238C624 142 776 142 818 238" stroke="#D9F7FF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M700 132V286" stroke="#16293F" stroke-width="30" stroke-linecap="round"/>
+  <path d="M700 132V286" stroke="#E8FBFF" stroke-opacity=".44" stroke-width="5" stroke-linecap="round"/>
+  <path d="M514 650L462 522L550 468L622 620Z" fill="#1C2438" fill-opacity=".7" stroke="#FFD0B3" stroke-opacity=".52" stroke-width="2"/>
+  <path d="M886 650L938 522L850 468L778 620Z" fill="#1B273A" fill-opacity=".7" stroke="#B6F2FF" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M514 650L462 522L550 468L622 620Z" fill="url(#warm)" opacity=".46"/>
+  <path d="M886 650L938 522L850 468L778 620Z" fill="url(#cool)" opacity=".5"/>
+  <circle cx="514" cy="476" r="18" fill="#4C0F0C"/>
+  <circle cx="886" cy="476" r="18" fill="#0F1E36"/>
+  <path d="M514 490V524" stroke="#FFE6D1" stroke-opacity=".72" stroke-width="3"/>
+  <path d="M886 490V524" stroke="#D9F7FF" stroke-opacity=".72" stroke-width="3"/>
+  <g opacity=".52">
+    <circle cx="318" cy="552" r="10" fill="#FFB883"/>
+    <circle cx="1056" cy="248" r="10" fill="#A0EDFF"/>
+    <circle cx="1180" cy="160" r="8" fill="#FFE7BF"/>
+    <circle cx="104" cy="728" r="8" fill="#A8F0FF"/>
+  </g>
+</svg>

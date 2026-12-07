@@ -1,0 +1,671 @@
+.shadow-shell {
+  --shadow-bg: #02060a;
+  --shadow-panel: rgba(4, 10, 15, 0.84);
+  --shadow-line: rgba(124, 245, 255, 0.14);
+  --shadow-cyan: #74fff0;
+  --shadow-gold: #ffb870;
+  --shadow-text: #f6f2ea;
+  --shadow-muted: #90a5ae;
+  position: relative;
+  min-height: 100vh;
+  padding: 12px;
+  color: var(--shadow-text);
+  overflow: hidden;
+}
+
+.shadow-backdrop {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.shadow-rain {
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 5.4%,
+      rgba(116, 255, 240, 0.025) 5.5% 5.8%,
+      transparent 6% 11.5%
+    );
+  mask-image: linear-gradient(180deg, rgba(255, 255, 255, 0.5), transparent 82%);
+  animation: shadow-rain-drift 18s linear infinite;
+}
+
+.shadow-grid {
+  position: absolute;
+  inset: auto -8% -18% -8%;
+  height: 64vh;
+  background-image:
+    linear-gradient(rgba(116, 255, 240, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(116, 255, 240, 0.12) 1px, transparent 1px);
+  background-size: 52px 52px;
+  transform: perspective(920px) rotateX(76deg);
+  opacity: 0.28;
+  animation: shadow-grid-breathe 12s ease-in-out infinite;
+}
+
+.shadow-equation-band {
+  position: absolute;
+  top: 14%;
+  left: -8%;
+  right: -8%;
+  transform: rotate(-8deg);
+  color: rgba(255, 255, 255, 0.04);
+  font: 700 clamp(2.2rem, 7vw, 6rem) "Agency FB", "Bahnschrift Condensed", sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  animation: shadow-band-drift 22s ease-in-out infinite;
+}
+
+.shadow-orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(110px);
+}
+
+.shadow-orb-a {
+  width: 420px;
+  height: 420px;
+  top: 12%;
+  left: -4%;
+  background: rgba(116, 255, 240, 0.14);
+  animation: shadow-orb-a-float 15s ease-in-out infinite;
+}
+
+.shadow-orb-b {
+  width: 360px;
+  height: 360px;
+  right: 6%;
+  top: 18%;
+  background: rgba(255, 184, 112, 0.15);
+  animation: shadow-orb-b-float 18s ease-in-out infinite;
+}
+
+.shadow-topbar,
+.shadow-layout {
+  position: relative;
+  z-index: 1;
+}
+
+.shadow-panel,
+.shadow-card,
+.shadow-button,
+.shadow-pill,
+.shadow-requirement,
+.shadow-chip,
+.shadow-chat-message,
+.shadow-fragment {
+  clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+}
+
+.shadow-panel,
+.shadow-card {
+  border: 1px solid var(--shadow-line);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent 28%),
+    linear-gradient(180deg, rgba(6, 12, 18, 0.96), rgba(3, 7, 11, 0.96));
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(18px);
+  animation: shadow-rise 700ms ease both;
+}
+
+.shadow-topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem 1.15rem;
+  margin-bottom: 12px;
+}
+
+.shadow-brand h1,
+.shadow-card h2 {
+  margin: 0;
+  font-family: "Agency FB", "Bahnschrift Condensed", "Trebuchet MS", sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.shadow-brand h1 {
+  font-size: clamp(2.6rem, 4vw, 4.8rem);
+  line-height: 0.9;
+}
+
+.shadow-kicker {
+  margin: 0 0 0.35rem;
+  color: var(--shadow-cyan);
+  font: 700 0.74rem Consolas, monospace;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.shadow-copy {
+  margin: 0.55rem 0 0;
+  color: var(--shadow-muted);
+  line-height: 1.5;
+}
+
+.shadow-top-actions,
+.shadow-pill-stack,
+.shadow-inline-actions,
+.shadow-stage-actions,
+.shadow-chat-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.shadow-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid rgba(116, 255, 240, 0.18);
+  padding: 0.8rem 1rem;
+  color: var(--shadow-text);
+  text-decoration: none;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05), transparent 58%),
+    rgba(8, 14, 21, 0.94);
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.shadow-button:hover {
+  transform: translateY(-2px);
+  border-color: rgba(116, 255, 240, 0.42);
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.28);
+}
+
+.shadow-button-ghost {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent 58%),
+    rgba(5, 10, 16, 0.88);
+}
+
+.shadow-button-warm {
+  border-color: rgba(255, 184, 112, 0.32);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent 58%),
+    linear-gradient(135deg, rgba(181, 106, 42, 0.96), rgba(90, 44, 18, 0.96));
+}
+
+.shadow-button-compact {
+  min-height: 38px;
+  padding: 0.62rem 0.86rem;
+  font-size: 0.92rem;
+}
+
+.shadow-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr) 360px;
+  gap: 12px;
+}
+
+.shadow-side,
+.shadow-stage-panel,
+.shadow-oracle-panel {
+  padding: 1rem;
+}
+
+.shadow-card + .shadow-card {
+  margin-top: 0.9rem;
+}
+
+.shadow-equation-box,
+.shadow-fragment-box,
+.shadow-provider-row,
+.shadow-field,
+.shadow-toggle,
+.shadow-requirement-head {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.shadow-equation-box,
+.shadow-fragment-box {
+  margin-top: 0.8rem;
+  padding: 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(4, 9, 14, 0.56);
+}
+
+.shadow-equation-box span,
+.shadow-fragment-box span,
+.shadow-field span {
+  color: var(--shadow-muted);
+  font: 700 0.72rem Consolas, monospace;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.shadow-telemetry-grid,
+.shadow-requirement-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.shadow-telemetry-item,
+.shadow-requirement {
+  padding: 0.72rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(4, 9, 14, 0.58);
+}
+
+.shadow-telemetry-item span {
+  display: block;
+  color: var(--shadow-muted);
+  font: 700 0.7rem Consolas, monospace;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.shadow-telemetry-item strong {
+  font-size: 1.25rem;
+}
+
+.shadow-status-line {
+  min-height: 48px;
+}
+
+.shadow-fragments {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.shadow-fragment,
+.shadow-fragment-empty {
+  padding: 0.78rem 0.84rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(4, 9, 14, 0.56);
+}
+
+.shadow-fragment p,
+.shadow-fragment-empty {
+  color: var(--shadow-muted);
+}
+
+.shadow-stage-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.shadow-stage-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.shadow-pill {
+  padding: 0.56rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(4, 8, 13, 0.82);
+  color: var(--shadow-muted);
+  font: 700 0.73rem Consolas, monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.shadow-pill strong {
+  color: var(--shadow-text);
+}
+
+.shadow-stage-wrap {
+  position: relative;
+  min-height: 640px;
+  border: 1px solid rgba(116, 255, 240, 0.18);
+  background:
+    radial-gradient(circle at 50% 12%, rgba(116, 255, 240, 0.08), transparent 26%),
+    rgba(4, 8, 12, 0.94);
+  overflow: hidden;
+}
+
+.shadow-stage-wrap::before,
+.shadow-stage-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.shadow-stage-wrap::before {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0), rgba(116,255,240,0.06), rgba(255,255,255,0));
+  transform: translateY(-110%);
+  animation: shadow-stage-scan 8s linear infinite;
+}
+
+.shadow-stage-wrap::after {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(116,255,240,0.08), transparent 48%),
+    linear-gradient(90deg, rgba(116,255,240,0.04), transparent 16%, transparent 84%, rgba(255,184,112,0.04));
+  mix-blend-mode: screen;
+}
+
+#shadow-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 640px;
+  cursor: crosshair;
+}
+
+.shadow-stage-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.shadow-formula-ghost {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255, 255, 255, 0.09);
+  font: 700 clamp(1.1rem, 2vw, 1.6rem) Consolas, monospace;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  animation: shadow-ghost-pulse 6s ease-in-out infinite;
+}
+
+.shadow-inspector {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(4, 9, 14, 0.84);
+  color: var(--shadow-muted);
+  backdrop-filter: blur(8px);
+}
+
+.shadow-requirements,
+.shadow-selection-row,
+.shadow-feed-card,
+.shadow-chat-card {
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(4, 9, 14, 0.58);
+}
+
+.shadow-requirements {
+  padding: 0.9rem;
+}
+
+.shadow-requirement {
+  min-height: 76px;
+}
+
+.shadow-requirement strong {
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.shadow-requirement.is-ok {
+  border-color: rgba(157, 255, 203, 0.24);
+  box-shadow: inset 0 0 0 1px rgba(157, 255, 203, 0.08);
+}
+
+.shadow-requirement.is-pending {
+  border-color: rgba(255, 124, 168, 0.14);
+}
+
+.shadow-selection-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  padding: 0.9rem;
+}
+
+.shadow-selection-empty {
+  color: var(--shadow-muted);
+}
+
+.shadow-chip {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 160px;
+  padding: 0.72rem 0.78rem;
+  border: 1px solid rgba(116, 255, 240, 0.16);
+  background: rgba(6, 12, 18, 0.92);
+  color: var(--shadow-text);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.shadow-chip:hover {
+  transform: translateY(-3px);
+  border-color: rgba(116, 255, 240, 0.34);
+  box-shadow: 0 14px 22px rgba(0, 0, 0, 0.24);
+}
+
+.shadow-chip-glyph {
+  color: var(--shadow-cyan);
+  font: 700 0.72rem Consolas, monospace;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.shadow-chip small {
+  color: var(--shadow-muted);
+}
+
+.shadow-feed-card,
+.shadow-chat-card {
+  padding: 0.9rem;
+}
+
+.shadow-feed-list,
+.shadow-chat-log {
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.shadow-feed-list li {
+  padding: 0.72rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(5, 11, 17, 0.58);
+}
+
+.shadow-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 0.8rem;
+}
+
+.shadow-field-wide {
+  grid-column: 1 / -1;
+}
+
+.shadow-field input,
+.shadow-field select,
+.shadow-chat-form textarea {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(7, 12, 18, 0.96);
+  color: var(--shadow-text);
+  padding: 0.82rem 0.9rem;
+  outline: none;
+}
+
+.shadow-field input:focus,
+.shadow-field select:focus,
+.shadow-chat-form textarea:focus {
+  border-color: rgba(116, 255, 240, 0.32);
+  box-shadow: 0 0 0 1px rgba(116, 255, 240, 0.18);
+}
+
+.shadow-toggle {
+  margin-top: 0.9rem;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--shadow-muted);
+}
+
+.shadow-provider-row {
+  margin-top: 0.9rem;
+  gap: 0.8rem;
+}
+
+.shadow-provider-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 0.44rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(116, 255, 240, 0.18);
+  color: var(--shadow-cyan);
+  font: 700 0.72rem Consolas, monospace;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.shadow-chat-log {
+  max-height: 440px;
+  overflow: auto;
+}
+
+.shadow-chat-message {
+  padding: 0.84rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  animation: shadow-rise 460ms ease both;
+}
+
+.shadow-chat-user {
+  background: rgba(7, 13, 20, 0.96);
+}
+
+.shadow-chat-assistant {
+  background: rgba(5, 11, 16, 0.92);
+  border-color: rgba(116, 255, 240, 0.12);
+}
+
+.shadow-chat-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.4rem;
+  color: var(--shadow-muted);
+  font: 700 0.72rem Consolas, monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.shadow-chat-message p {
+  margin: 0;
+  color: var(--shadow-text);
+  line-height: 1.55;
+}
+
+@keyframes shadow-rain-drift {
+  from { transform: translateY(0); }
+  to { transform: translateY(46px); }
+}
+
+@keyframes shadow-grid-breathe {
+  0%, 100% { opacity: 0.24; transform: perspective(920px) rotateX(76deg) translateY(0); }
+  50% { opacity: 0.34; transform: perspective(920px) rotateX(76deg) translateY(-10px); }
+}
+
+@keyframes shadow-band-drift {
+  0%, 100% { transform: rotate(-8deg) translateX(0); opacity: 1; }
+  50% { transform: rotate(-7deg) translateX(18px); opacity: 0.82; }
+}
+
+@keyframes shadow-orb-a-float {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(36px, -18px, 0) scale(1.06); }
+}
+
+@keyframes shadow-orb-b-float {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-26px, 20px, 0) scale(1.08); }
+}
+
+@keyframes shadow-stage-scan {
+  0% { transform: translateY(-110%); }
+  100% { transform: translateY(110%); }
+}
+
+@keyframes shadow-ghost-pulse {
+  0%, 100% { opacity: 0.35; letter-spacing: 0.18em; }
+  50% { opacity: 0.62; letter-spacing: 0.22em; }
+}
+
+@keyframes shadow-rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.shadow-chat-form {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
+@media (max-width: 1460px) {
+  .shadow-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .shadow-side,
+  .shadow-stage-panel,
+  .shadow-oracle-panel {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .shadow-shell {
+    padding: 8px;
+  }
+
+  .shadow-topbar,
+  .shadow-side,
+  .shadow-stage-panel,
+  .shadow-oracle-panel {
+    padding: 0.85rem;
+  }
+
+  .shadow-topbar,
+  .shadow-stage-head {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .shadow-field-grid,
+  .shadow-telemetry-grid,
+  .shadow-requirement-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shadow-stage-wrap,
+  #shadow-canvas {
+    min-height: 500px;
+  }
+
+  .shadow-top-actions,
+  .shadow-inline-actions,
+  .shadow-stage-actions,
+  .shadow-chat-actions {
+    width: 100%;
+  }
+
+  .shadow-top-actions .shadow-button,
+  .shadow-inline-actions .shadow-button,
+  .shadow-stage-actions .shadow-button,
+  .shadow-chat-actions .shadow-button {
+    flex: 1 1 180px;
+  }
+}

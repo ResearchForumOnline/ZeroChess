@@ -1,0 +1,36 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="armor" x1="126" y1="86" x2="360" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3429"/>
+      <stop offset="0.45" stop-color="#0D1713"/>
+      <stop offset="1" stop-color="#050A08"/>
+    </linearGradient>
+    <linearGradient id="scale" x1="202" y1="138" x2="320" y2="238" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B2FFA2"/>
+      <stop offset="1" stop-color="#3FCF7F"/>
+    </linearGradient>
+    <radialGradient id="eye" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(286 148) rotate(90) scale(22 40)">
+      <stop stop-color="#FFE58F"/>
+      <stop offset="1" stop-color="#FF7A3D"/>
+    </radialGradient>
+  </defs>
+  <path d="M120 416L158 284L206 216H308L364 276L396 416L348 430L324 342H192L170 432L120 416Z" fill="url(#armor)"/>
+  <path d="M200 96L264 64L330 98L360 154L330 216L266 234L208 216L172 158L200 96Z" fill="url(#scale)"/>
+  <path d="M220 116L266 96L308 114L326 150L304 188L264 200L226 188L204 150L220 116Z" fill="#0B110D"/>
+  <path d="M216 160L196 122L176 162L196 198L216 160Z" fill="#5BE27E"/>
+  <ellipse cx="286" cy="148" rx="28" ry="16" fill="url(#eye)"/>
+  <ellipse cx="286" cy="148" rx="9" ry="11" fill="#0E0C09"/>
+  <path d="M230 140L258 144L236 156L230 140Z" fill="#D7FFB0"/>
+  <path d="M254 180L296 184L272 206L240 198L254 180Z" fill="#2D7A4A"/>
+  <path d="M206 216L166 256L166 348L214 326L236 254L206 216Z" fill="url(#armor)"/>
+  <path d="M312 228L356 264L374 336L334 322L298 258L312 228Z" fill="url(#armor)"/>
+  <rect x="326" y="290" width="122" height="30" rx="10" transform="rotate(12 326 290)" fill="#101714"/>
+  <rect x="390" y="302" width="72" height="22" rx="9" transform="rotate(12 390 302)" fill="#263C31"/>
+  <rect x="300" y="282" width="42" height="54" rx="12" transform="rotate(12 300 282)" fill="#0D1511"/>
+  <path d="M222 342H312L344 440H186L222 342Z" fill="url(#armor)"/>
+  <path d="M234 340L254 432H282L298 340H234Z" fill="#1D2B24"/>
+  <path d="M208 432L190 490H230L244 440L208 432Z" fill="#0A110E"/>
+  <path d="M298 440L312 490H352L330 432L298 440Z" fill="#0A110E"/>
+  <path d="M212 248L244 284" stroke="#9EFFB9" stroke-opacity="0.28" stroke-width="4"/>
+  <path d="M304 246L342 286" stroke="#9EFFB9" stroke-opacity="0.22" stroke-width="4"/>
+</svg>
